@@ -1,7 +1,7 @@
 # Board partitioning & interconnects
 
 ## Carrier board
-- Pi Zero 2W on M2.5 standoffs via 2x20 female header (Pi mounted components-up, sits above carrier)
+- Pi Zero 2W components-up on the case floor, 40-pin ribbon to carrier J3
 - Power: USB-C input (5.1k CC pull-downs, power-only) -> rear latching switch header -> 2A polyfuse -> 5V rail -> header pins 2/4 + amp + hub
 - RS-232: MAX3238 (SSOP-28) + female DB25 right-angle on rear edge
 - Audio: MAX98357A (on-board, QFN, or module footprint) -> 2-pin JST-XH speaker
@@ -19,4 +19,19 @@
 
 ## Decisions
 - Assembly: JLCPCB PCBA for SMD (MAX98357A TQFN, ST3232 x2, passives). No THT MAX98357A exists; Adafruit 3006 module is the hand-solder fallback.
-- Pi interface: 2x20 2.54mm header, Pi components-up on M2.5 standoffs.
+- Pi interface: 2x20 2.54mm shrouded header J3 + 40-pin ribbon; Pi on case-floor standoffs.
+
+## Mechanical decisions (rev A placement)
+
+- **Pi Zero 2W mounts to the case floor** on its own M2.5 standoffs, not on the carrier. The carrier has only its four M3 holes.
+- **Pi sits to the right of the carrier** (viewed from the rear). The 2x20 ribbon header J3 is on the carrier right edge, so the 40-pin ribbon is short and straight.
+- **Rear panel, left to right (viewed from behind):** DB25 (on the carrier) | carrier rear switch header J2 + USB-C power J1 | Pi-side cluster: mini-HDMI to HDMI panel extension, USB hub panel ports.
+  HDMI and USB use panel-mount extension cables, so the Pi position only needs to keep those cables short.
+- **Rear wall is 3 mm thick.** The DB25 shell overhangs the carrier edge by about 8 mm. The metal flange sits behind the wall and the shell passes through a D-cutout. Place the carrier so that its rear edge is about 5 mm inside the walls
+## Mechanical decisions (rev A placement)
+
+- **Pi Zero 2W mounts to the case floor** on its own M2.5 standoffs, not on the carrier. The carrier has only its four M3 mounting holes. It connects to the Pi with a 40-pin ribbon.
+- **The Pi sits to the right of the carrier** (viewed from the rear). The 2x20 ribbon header J3 is on the carrier's right edge, so the ribbon is short and straight.
+- **Rear panel, left to right (viewed from behind):** DB25 (carrier) | rear switch header J2 + USB-C power J1 (carrier) | HDMI + USB-A (Pi side, panel-mount extension cables).
+- **The rear wall is 3 mm.** The DB25 metal shell overhangs the carrier rear edge by about 8 mm. Put the carrier rear edge about 5 mm inside the wall's inner face so that the flange sits against the wall and the shell passes through the D-cutout. Get the exact cutouts from the STEP export.
+- **J4 (speaker) and J7 (hub power)** moved to the front edge to make room for J3.
