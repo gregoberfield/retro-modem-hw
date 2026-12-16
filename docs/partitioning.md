@@ -20,7 +20,7 @@
 ## Decisions
 - Assembly: JLCPCB PCBA for SMD (MAX98357A TQFN, ST3232 x2, passives). No THT MAX98357A exists; Adafruit 3006 module is the hand-solder fallback.
 - Pi interface: 2x20 2.54mm shrouded header J3 + 40-pin ribbon; Pi on case-floor standoffs.
-- **Board size: 90 x 70 mm** (left edge trimmed 10 mm from the original 100 x 70; the strip held only GND pour and stitching vias). Mounting holes M3 at (116,104), (116,148), (166,116), (175,158) in board coords.
+- **Board size: 80 x 65 mm** (compacted from 80 x 65; RS-232 section and DB9 moved left, rear edge pulled in 5 mm). Four M3 mounting holes on a **62 x 41 mm rectangle**, measured from the board top-left corner: (4,12), (66,12), (4,53), (66,53). The Pi header (J3) occupies the right strip, so the right-hand holes sit 14 mm in from the right edge.
 
 ## Mechanical decisions (rev A placement)
 
