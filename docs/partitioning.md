@@ -20,6 +20,7 @@
 ## Decisions
 - Assembly: JLCPCB PCBA for SMD (MAX98357A TQFN, ST3232 x2, passives). No THT MAX98357A exists; Adafruit 3006 module is the hand-solder fallback.
 - Pi interface: 2x20 2.54mm shrouded header J3 + 40-pin ribbon; Pi on case-floor standoffs.
+- **Board size: 90 x 70 mm** (left edge trimmed 10 mm from the original 100 x 70; the strip held only GND pour and stitching vias). Mounting holes M3 at (116,104), (116,148), (166,116), (175,158) in board coords.
 
 ## Mechanical decisions (rev A placement)
 
@@ -33,5 +34,4 @@
 - **Pi Zero 2W mounts to the case floor** on its own M2.5 standoffs, not on the carrier. The carrier has only its four M3 mounting holes. It connects to the Pi with a 40-pin ribbon.
 - **The Pi sits to the right of the carrier** (viewed from the rear). The 2x20 ribbon header J3 is on the carrier's right edge, so the ribbon is short and straight.
 - **Rear panel, left to right (viewed from behind):** DE9 (carrier) | rear switch header J2 + USB-C power J1 (carrier) | HDMI + USB-A (Pi side, panel-mount extension cables).
-- **The rear wall is 3 mm.** The DE9 metal shell overhangs the carrier rear edge by about 8 mm (same housed footprint family as before). Put the carrier rear edge about 5 mm inside the wall's inner face so that the flange sits against the wall and the shell passes through the D-cutout. Get the exact cutouts from the STEP export.
 - **J4 (speaker) and J7 (hub power)** moved to the front edge to make room for J3.
