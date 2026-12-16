@@ -33,3 +33,11 @@
 | R10 | 10k RESET pull-up | 0603 |
 | J1 | 2x5 IDC | THT |
 | J2 | rocker 1x2 | THT |
+
+## Carrier rev A — JLCPCB sourcing (catalog snapshot 2026-12-16)
+
+Fab package: `hardware/carrier/fab/` (gerbers zip, `carrier-bom-jlc.csv`, `carrier-cpl.csv`, `carrier.step`).
+Basic parts: all R/C and Q1. Extended (setup fee ~$3 each): U2 C910544, U3/U4 C165465, F1 C960026,
+J1 C5246813 (low stock ~870 — alt TYPE-C-31-M-12 C165948 needs footprint swap), J8 C141882.
+Through-hole connectors (J2–J8, C15) can be JLC THT-assembled or hand-soldered.
+Before ordering: check CPL rotations in JLC's preview (U2/U3/U4/Q1/J1 most likely to need offsets).

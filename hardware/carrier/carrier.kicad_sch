@@ -9161,7 +9161,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C5246813"
+			(at 45.72 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "USB4125-GF-A-0190"
+			(at 45.72 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 25.4 88.9 0)
@@ -9221,7 +9239,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C23186"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF5101T5E"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 35.56 88.9 0)
@@ -9281,7 +9317,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C23186"
+			(at 35.56 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF5101T5E"
+			(at 35.56 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 88.9 50.8 0)
@@ -9341,7 +9395,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C131337"
+			(at 88.9 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-PH-K-S(LF)(SN)"
+			(at 88.9 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:Polyfuse")
 		(at 111.76 50.8 90)
@@ -9401,7 +9473,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C960026"
+			(at 111.76 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BSMD1812-200-30V"
+			(at 111.76 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 134.62 63.5 0)
@@ -9463,7 +9553,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C12891"
+			(at 134.62 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A226KAHNNNE"
+			(at 134.62 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 147.32 63.5 0)
@@ -9525,7 +9633,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 147.32 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 147.32 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x20_Odd_Even")
 		(at 220.98 101.6 0)
@@ -9585,7 +9711,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C48687632"
+			(at 220.98 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BH254V-40P"
+			(at 220.98 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Interface_UART:MAX3232")
 		(at 66.04 160.02 0)
@@ -9647,7 +9791,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C165465"
+			(at 66.04 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ST3232CDR"
+			(at 66.04 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Interface_UART:MAX3232")
 		(at 66.04 236.22 0)
@@ -9709,7 +9871,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C165465"
+			(at 66.04 236.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ST3232CDR"
+			(at 66.04 236.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Audio:MAX98357A")
 		(at 317.5 60.96 0)
@@ -9769,7 +9949,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C910544"
+			(at 317.5 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MAX98357AETE+T"
+			(at 317.5 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 284.48 43.18 0)
@@ -9829,7 +10027,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C22935"
+			(at 284.48 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1004T5E"
+			(at 284.48 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 358.14 30.48 0)
@@ -9891,7 +10107,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C15850"
+			(at 358.14 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 358.14 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 370.84 30.48 0)
@@ -9953,7 +10187,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 370.84 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 370.84 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 375.92 63.5 0)
@@ -10013,7 +10265,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C131337"
+			(at 375.92 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-PH-K-S(LF)(SN)"
+			(at 375.92 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x08")
 		(at 330.2 152.4 0)
@@ -10073,7 +10343,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C492407"
+			(at 330.2 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PZ254V-11-08P"
+			(at 330.2 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 299.72 167.64 0)
@@ -10133,7 +10421,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C22775"
+			(at 299.72 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 299.72 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x05_Odd_Even")
 		(at 330.2 218.44 0)
@@ -10193,7 +10499,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C492442"
+			(at 330.2 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BH254V-10P"
+			(at 330.2 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 381 152.4 0)
@@ -10253,7 +10577,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C131337"
+			(at 381 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-PH-K-S(LF)(SN)"
+			(at 381 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Transistor_FET:2N7002")
 		(at 304.8 190.5 0)
@@ -10315,7 +10657,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C8545"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7002"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 289.56 200.66 0)
@@ -10375,7 +10735,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C25803"
+			(at 289.56 200.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 289.56 200.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 160.02 63.5 0)
@@ -10437,7 +10815,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C160145"
+			(at 160.02 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERS1AM471F12OT"
+			(at 160.02 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 25.4 139.7 0)
@@ -10499,7 +10895,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 25.4 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 25.4 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 25.4 154.94 0)
@@ -10561,7 +10975,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 25.4 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 25.4 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 25.4 170.18 0)
@@ -10623,7 +11055,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 25.4 170.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 25.4 170.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 25.4 185.42 0)
@@ -10685,7 +11135,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 25.4 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 25.4 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 101.6 139.7 0)
@@ -10747,7 +11215,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 101.6 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 101.6 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 25.4 215.9 0)
@@ -10809,7 +11295,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 25.4 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 25.4 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 25.4 231.14 0)
@@ -10871,7 +11375,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 25.4 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 25.4 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 25.4 246.38 0)
@@ -10933,7 +11455,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 25.4 246.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 25.4 246.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 25.4 261.62 0)
@@ -10995,7 +11535,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 25.4 261.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 25.4 261.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 101.6 215.9 0)
@@ -11057,7 +11615,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C14663"
+			(at 101.6 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 101.6 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 200.66 30.48 0)
@@ -11361,5 +11937,23 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C141882"
+			(at 152.4 200.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "D-DMR009PF-D002"
+			(at 152.4 200.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 )
