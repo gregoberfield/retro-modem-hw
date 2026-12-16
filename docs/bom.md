@@ -12,7 +12,7 @@
 | J3 | 1 | 2x20 shrouded header (ribbon to Pi) | - | THT 2.54 | hand |
 | U3, U4 | 2 | ST3232 RS-232 transceiver | - | SOIC-16 | JLC |
 | C3-C12 | 10 | ST3232 charge-pump + VCC decoupling | 100nF | 0603 | JLC |
-| J8 | 1 | DB25 female right-angle | - | THT | hand |
+| J8 | 1 | DE9 female right-angle (housed, 4-40 jackscrew) | - | THT | hand |
 | U2 | 1 | MAX98357A I2S amp | - | TQFN-16 3x3 | JLC (no THT version; Adafruit 3006 is the hand-build fallback) |
 | R4 | 1 | Amp SD_MODE pull-up (enables, L+R/2) | 1M | 0603 | JLC |
 | C13, C14 | 2 | Amp supply decoupling | 10uF / 100nF | 0805/0603 | JLC |

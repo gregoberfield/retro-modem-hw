@@ -3,7 +3,7 @@
 Hardware for a Hayes Smartmodem-style retro WiFi modem / BBS host.
 
 - SBC: Raspberry Pi Zero 2W (dev target), header kept Orange Pi Zero 3W-compatible where practical
-- Carrier board: the Pi mounts on it; carries power, RS-232 (DB25), LED-board connector, display connector, audio amp, USB hub pigtail
+- Carrier board: the Pi mounts on it; carries power, RS-232 (DE9), LED-board connector, display connector, audio amp, USB hub pigtail
 - Front LED board: 9 red LEDs (HS AA CD OH RD SD TR MR WF) + rocker, on a cable
 - Display: ST7789V 2.0" 240x320 SPI TFT, on standoffs beside the carrier, ribbon cable
 - Tools: KiCad 10 (files are plain text, reviewed in Windows KiCad)

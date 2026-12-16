@@ -1,4 +1,4 @@
-"""Tidy silkscreen/fab text, clip DB25 silk at board edge, fix starved GND thermals."""
+"""Tidy silkscreen/fab text, clip DE9 silk at board edge, fix starved GND thermals."""
 import pcbnew
 B='carrier.kicad_pcb'
 b=pcbnew.LoadBoard(B)

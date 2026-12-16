@@ -1,11 +1,11 @@
 ** Drc report for carrier.kicad_pcb **
-** Created on 2026-12-16T21:32:41 **
+** Created on 2026-12-16T21:44:13 **
 ** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 1 DRC violations **
-[lib_footprint_mismatch]: Footprint 'DSUB-25_Socket_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm' does not match copy in library 'Connector_Dsub'
+[lib_footprint_mismatch]: Footprint 'DSUB-9_Socket_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm' does not match copy in library 'Connector_Dsub'
     Local override; warning
-    @(160.6200 mm, 158.1450 mm): Footprint J8
+    @(149.5400 mm, 158.1450 mm): Footprint J8
 
 ** Found 0 unconnected pads **
 
