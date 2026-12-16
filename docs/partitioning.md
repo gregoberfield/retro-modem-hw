@@ -1,7 +1,7 @@
 # Board partitioning & interconnects
 
 ## Carrier board
-- Pi Zero 2W on M2.5 standoffs via 2x20 female header (Pi mounted component-side down or up - TBD with case)
+- Pi Zero 2W on M2.5 standoffs via 2x20 female header (Pi mounted components-up, sits above carrier)
 - Power: USB-C input (5.1k CC pull-downs, power-only) -> rear latching switch header -> 2A polyfuse -> 5V rail -> header pins 2/4 + amp + hub
 - RS-232: MAX3238 (SSOP-28) + female DB25 right-angle on rear edge
 - Audio: MAX98357A (on-board, QFN, or module footprint) -> 2-pin JST-XH speaker
@@ -16,3 +16,7 @@
 
 ## Fab
 - JLCPCB/PCBWay 2-layer, 1.6mm, min 0.2mm track/space, LCSC part numbers in BOM for assembly option
+
+## Decisions
+- Assembly: JLCPCB PCBA for SMD (MAX98357A TQFN, ST3232 x2, passives). No THT MAX98357A exists; Adafruit 3006 module is the hand-solder fallback.
+- Pi interface: 2x20 2.54mm header, Pi components-up on M2.5 standoffs.
