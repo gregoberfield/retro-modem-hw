@@ -1,0 +1,42 @@
+** Drc report for carrier.kicad_pcb **
+** Created on 2026-12-16T21:25:46 **
+** Report includes: Errors, Warnings **
+
+** Found 6 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.0000 mm, 100.0000 mm): Zone [/GND] on F.Cu, priority 0
+    @(121.0625 mm, 112.9500 mm): Pad 2 [/GND] of Q1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.0000 mm, 100.0000 mm): Zone [/GND] on F.Cu, priority 0
+    @(181.4375 mm, 119.7500 mm): Pad 11 [/GND] of U2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.0000 mm, 100.0000 mm): Zone [/GND] on F.Cu, priority 0
+    @(193.2300 mm, 118.0300 mm): PTH pad 9 [/GND] of J3
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 2 spokes connected to isolated island)
+    Local override; error
+    @(100.0000 mm, 100.0000 mm): Zone [/GND] on F.Cu, priority 0
+    @(195.7700 mm, 130.7300 mm): PTH pad 20 [/GND] of J3
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(200.0000 mm, 170.0000 mm): Segment on Edge.Cuts
+    @(117.3900 mm, 170.8250 mm): Segment of J8 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(200.0000 mm, 170.0000 mm): Segment on Edge.Cuts
+    @(170.6100 mm, 156.2850 mm): Segment of J8 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
