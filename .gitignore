@@ -1,0 +1,11 @@
+# KiCad
+*.kicad_prl
+*-backups/
+*.bak
+*.lck
+_autosave-*
+~*
+fp-info-cache
+*.kicad_sch-bak
+# fab output (generated)
+hardware/*/fab/
