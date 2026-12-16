@@ -1,32 +1,11 @@
 ** Drc report for carrier.kicad_pcb **
-** Created on 2026-12-16T21:25:46 **
-** Report includes: Errors, Warnings **
+** Created on 2026-12-16T21:30:40 **
+** Report includes: Errors, Warnings, Exclusions **
 
-** Found 6 DRC violations **
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(100.0000 mm, 100.0000 mm): Zone [/GND] on F.Cu, priority 0
-    @(121.0625 mm, 112.9500 mm): Pad 2 [/GND] of Q1 on F.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(100.0000 mm, 100.0000 mm): Zone [/GND] on F.Cu, priority 0
-    @(181.4375 mm, 119.7500 mm): Pad 11 [/GND] of U2 on F.Cu
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(100.0000 mm, 100.0000 mm): Zone [/GND] on F.Cu, priority 0
-    @(193.2300 mm, 118.0300 mm): PTH pad 9 [/GND] of J3
-[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 2 spokes connected to isolated island)
-    Local override; error
-    @(100.0000 mm, 100.0000 mm): Zone [/GND] on F.Cu, priority 0
-    @(195.7700 mm, 130.7300 mm): PTH pad 20 [/GND] of J3
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(200.0000 mm, 170.0000 mm): Segment on Edge.Cuts
-    @(117.3900 mm, 170.8250 mm): Segment of J8 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(200.0000 mm, 170.0000 mm): Segment on Edge.Cuts
-    @(170.6100 mm, 156.2850 mm): Segment of J8 on F.Silkscreen
+** Found 1 DRC violations **
+[lib_footprint_mismatch]: Footprint 'DSUB-25_Socket_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm' does not match copy in library 'Connector_Dsub'
+    Local override; warning
+    @(160.6200 mm, 158.1450 mm): Footprint J8
 
 ** Found 0 unconnected pads **
 
