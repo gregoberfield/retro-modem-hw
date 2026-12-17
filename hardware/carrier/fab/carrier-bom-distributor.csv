@@ -1,0 +1,19 @@
+Manufacturer,Manufacturer Part Number,Qty Per Board,Qty To Order,Designators,Description,Notes
+Analog Devices,MAX98357AETE+T,1,2,U2,I2S class-D mono amp TQFN-16 3x3,Hot air; spare in case of a bad joint
+STMicroelectronics,ST3232CDR,2,3,"U3,U4",RS-232 transceiver SOIC-16,
+onsemi,2N7002LT1G,1,5,Q1,N-MOSFET SOT-23,
+Yageo,CC0603KRX7R9BB104,12,50,"C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C14",100nF 50V X7R 0603,Cut tape; extras are cheap
+Samsung Electro-Mechanics,CL21A106KAYNNNE,1,10,C13,10uF 25V X5R 0805,
+Samsung Electro-Mechanics,CL31A226KAHNNNE,1,10,C1,22uF 25V X5R 1206,
+Panasonic,EEU-FR1A471,1,2,C15,470uF 10V radial 8mm 3.5mm pitch,
+Yageo,RC0603FR-075K1L,2,10,"R1,R2",5.1k 1% 0603,
+Yageo,RC0603FR-07100KL,1,10,R3,100k 1% 0603,
+Yageo,RC0603FR-071ML,1,10,R4,1M 1% 0603,
+Yageo,RC0603FR-07100RL,1,10,R5,100R 1% 0603,
+Littelfuse,1812L200/12DR,1,2,F1,PTC resettable fuse 2A hold 12V 1812,
+GCT,USB4125-GF-A,1,2,J1,USB-C power-only receptacle 6P,Footprint is GCT USB4125 - confirm variant suffix on order page
+JST,B2B-PH-K-S(LF)(SN),3,5,"J2,J4,J7",JST-PH 2-pin vertical header,
+Wurth Elektronik,61204021621,1,1,J3,2x20 shrouded box header 2.54mm vertical,
+Wurth Elektronik,61201021621,1,1,J5,2x5 shrouded box header 2.54mm vertical,
+Sullins,PREC008SAAN-RC,1,2,J6,1x8 pin header 2.54mm vertical,
+Amphenol,L717SDE09S,1,1,J8,DE9 female right-angle PCB mount,VERIFY against footprint before ordering (see bom.md)
