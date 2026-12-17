@@ -1,0 +1,21 @@
+Mfr Part Number,Manufacturer,Quantity,Customer Reference,Description,Qty per board,Notes
+CL31A226KAHNNNE,Samsung Electro-Mechanics,3,C1,22uF 25V X5R 1206,1,
+CC0603KRX7R9BB104,YAGEO,20,C2-C12 C14,100nF 50V X7R 0603,12,spares included
+CL21A106KAYNNNE,Samsung Electro-Mechanics,3,C13,10uF 25V X5R 0805,1,
+EEU-FR1A471,Panasonic,1,C15,470uF 10V radial 8mm P3.5mm,1,VERIFY 8mm dia / 3.5mm pitch
+MF-MSMF200-2,Bourns,2,F1,PTC fuse 2A hold 1812,1,sub for BSMD1812-200-30V
+USB4125-GF-A-0190,GCT,2,J1,USB-C power-only receptacle 6P,1,
+B2B-PH-K-S(LF)(SN),JST,3,J2 J4 J7,JST-PH 2p vertical header,3,
+PHR-2,JST,4,J2 J4 J7 mate,JST-PH 2p housing,0,for cables
+SPH-002T-P0.5S,JST,12,J2 J4 J7 mate,JST-PH crimp contact,0,for cables
+61204021621,Wurth Elektronik,1,J3,2x20 shrouded box header 2.54mm,1,sub for BH254V-40P
+61201021621,Wurth Elektronik,1,J5,2x5 shrouded box header 2.54mm,1,sub for BH254V-10P
+61300811121,Wurth Elektronik,1,J6,1x8 pin header 2.54mm,1,sub for PZ254V-11-08P
+TBD,TBD,1,J8,DE9 female right-angle housed 4-40,1,VERIFY against KiCad footprint before ordering
+2N7002,Nexperia,3,Q1,N-MOSFET SOT-23,1,
+RC0603FR-075K1L,YAGEO,10,R1 R2,5.1k 1% 0603,2,
+RC0603FR-07100KL,YAGEO,10,R3,100k 1% 0603,1,
+RC0603FR-071ML,YAGEO,10,R4,1M 1% 0603,1,
+RC0603FR-07100RL,YAGEO,10,R5,100R 1% 0603,1,
+MAX98357AETE+T,Analog Devices,2,U2,I2S class-D amp TQFN-16,1,1 spare
+ST3232CDR,STMicroelectronics,3,U3 U4,RS-232 transceiver SOIC-16,2,alt TI MAX3232ECDR
